@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lexcite · Legal citation helper</title>
+<meta name="description" content="Format legal citations in OSCOLA and copy them into your essay.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="logo">§</span><div><strong>Lexcite</strong><small>OSCOLA 5th edition</small></div></div>
+</header>
+<nav class="nav" aria-label="Sections">
+  <button type="button" data-view="cite" class="on">Cite</button>
+  <button type="button" data-view="library">Library <span id="count" class="badge">0</span></button>
+</nav>
+<main>
+  <section id="cite">
+    <div id="types" class="chips"></div>
+    <div class="layout">
+      <form id="form" class="card" onsubmit="return false"></form>
+      <aside id="preview" class="card sticky"></aside>
+    </div>
+  </section>
+  <section id="library" hidden></section>
+</main>
+<p class="note">Lexcite formats what you type. It does not look anything up or check abbreviations, so compare with your school’s guide and the <a href="https://legalabbrevs.cardiff.ac.uk/" target="_blank" rel="noopener noreferrer">Cardiff Index of Legal Abbreviations</a>. On iPhone: Share, then Add to Home Screen.</p>
+<div id="toast" role="status"></div>
+</body>
+</html>
